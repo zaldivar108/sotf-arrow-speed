@@ -1,0 +1,10 @@
+{
+  "id": "ArrowSpeed",
+  "name": "Arrow Speed",
+  "author": "zaldivar108",
+  "version": "1.0.0",
+  "description": "Makes bow arrows fly faster, so they drop less over distance. Damage stays the same.",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod"
+}
